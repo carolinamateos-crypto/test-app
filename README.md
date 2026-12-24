@@ -21,3 +21,33 @@ The project is a single-file Python CLI. It prompts for a bill amount and tip pe
 ## Prerequisites
 
 - Python 3.6 or later (the code uses formatted string literals).
+
+## Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/carolinamateos-crypto/test-app.git
+   cd test-app
+   ```
+2. No dependency installation is required.
+
+## Usage
+
+Run the program from the repository root:
+
+```bash
+python main.py
+```
+
+Enter the bill amount and tip percentage when prompted. For example, entering `50` and `15` prints a tip of `7.50` and a total of `57.50`.
+
+## Testing
+
+No test suite or test command is present in the repository.
+
+## Project Structure
+
+```text
+.
+└── main.py    # CLI entry point and tip calculation function
+```
